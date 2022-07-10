@@ -1,0 +1,1 @@
+Bot skeleton for discord. 
